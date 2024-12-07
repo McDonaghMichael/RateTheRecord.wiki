@@ -1,4 +1,6 @@
 RateTheRecord's entire premise is rating albums out of 10. These albums are then stored and appear in the Leaderboard rankings for users to see which albums are the best reviewed.
+![image](https://github.com/user-attachments/assets/fe295101-506e-4b2d-b30d-cc7ae851c68d)
+
 
 URL: `/leaderboard`
 
